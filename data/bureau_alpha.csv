@@ -1,0 +1,9 @@
+application_ref,borrower_name,risk_index,assessment_date,birth_date,residence
+AL-101,Veena Singh,725,01-Jun-2026,12-Mar-1985,"12 Rose Lane"
+AL-102,Lina Verma,675,02-Jun-2026,25-Jul-1990,"34 Pine Ave"
+AL-103,Sameer Gupta,595,03-Jun-2026,09-Nov-1988,"56 Oak Rd"
+AL-104,Sofia Alvarez,815,04-Jun-2026,20-Feb-1982,"78 Maple Blvd"
+AL-105,Owen Park,645,05-Jun-2026,14-Sep-1987,"90 Cedar Lane"
+AL-106,Priya Singh,705,06-Jun-2026,11-Aug-1993,"21 Lotus Street"
+AL-107,Veena Singh,460,07-Jun-2026,12-Mar-1985,"33 Birch Court"
+AL-108,,615,08-Jun-2026,17-Apr-1991,"88 Elm Street"

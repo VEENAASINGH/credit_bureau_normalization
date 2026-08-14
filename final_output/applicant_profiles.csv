@@ -1,0 +1,12 @@
+applicant_key,name,date_of_birth,blended_score,bureau_count,match_type
+APPL-0001,Mateo Cruz,02-Dec-1984,0.3871,1,single_source
+APPL-0002,Sameer Gupta,09-Nov-1988,0.1902,2,exact
+APPL-0003,Priya Singh,11-Aug-1993,0.6901,1,single_source
+APPL-0004,Veena Singh,12-Mar-1985,0.5576,3,exact
+APPL-0005,Owen Park,14-Sep-1987,0.3412,2,exact
+APPL-0006,,17-Apr-1991,0.4366,1,single_source
+APPL-0007,Sofia Alvarez,20-Feb-1982,1.0,3,exact
+APPL-0008,Lina Verma,25-Jul-1990,0.5459,3,exact
+APPL-0009,Aisha Khan,30-Jan-1992,0.9355,1,single_source
+APPL-0010,Unknown Applicant,,0.0,1,single_source
+APPL-0011,Unknown Applicant,,0.0323,1,single_source

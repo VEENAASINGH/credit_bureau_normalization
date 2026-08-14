@@ -1,0 +1,16 @@
+RECONCILIATION SUMMARY
+
+1) WHAT CAME IN
+   - bureau_alpha: 8 records
+   - bureau_beta: 6 records
+   - bureau_gamma: 6 records
+   - TOTAL: 20 records
+
+2) WHAT MATCHED
+   - 3 bureaus: 3
+   - 2 bureaus: 2
+   - 1 bureau: 6
+
+3) WHAT WAS INCOMPLETE
+   - missing_date_of_birth: 2
+

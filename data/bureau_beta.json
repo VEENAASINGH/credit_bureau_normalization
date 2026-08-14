@@ -1,0 +1,50 @@
+[
+    {
+        "case_id": "B-201",
+        "customer": "Veena Singh",
+        "credit_points": 83,
+        "statement_date": "01-Jun-2026",
+        "dob": "12-Mar-1985",
+        "home_address": "12 Rose Lane"
+    },
+    {
+        "case_id": "B-202",
+        "customer": "Lina Verma",
+        "credit_points": 76,
+        "statement_date": "02-Jun-2026",
+        "dob": "25-Jul-1990",
+        "home_address": "34 Pine Ave"
+    },
+    {
+        "case_id": "B-203",
+        "customer": "Sofia Alvarez",
+        "credit_points": 91,
+        "statement_date": "04-Jun-2026",
+        "dob": "20-Feb-1982",
+        "home_address": "78 Maple Blvd"
+    },
+    {
+        "case_id": "B-204",
+        "customer": "Aisha Khan",
+        "credit_points": 89,
+        "statement_date": "05-Jun-2026",
+        "dob": "30-Jan-1992",
+        "home_address": "77 Rose Street"
+    },
+    {
+        "case_id": "B-205",
+        "customer": "Mateo Cruz",
+        "credit_points": 72,
+        "statement_date": "06-Jun-2026",
+        "dob": "02-Dec-1984",
+        "home_address": "44 Palm Avenue"
+    },
+    {
+        "case_id": "B-206",
+        "customer": "Unknown Applicant",
+        "credit_points": 60,
+        "statement_date": "09-Jun-2026",
+        "dob": "",
+        "home_address": "3 Unknown Way"
+    }
+]

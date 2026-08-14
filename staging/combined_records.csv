@@ -1,0 +1,21 @@
+source,source_record_id,name_raw,name_normalized,score_raw,score_scale,score_normalized,report_date,date_of_birth,address
+bureau_alpha,AL-101,Veena Singh,VEENA SINGH,725,460.0-815.0,0.7465,01-Jun-2026,12-Mar-1985,12 Rose Lane
+bureau_alpha,AL-102,Lina Verma,LINA VERMA,675,460.0-815.0,0.6056,02-Jun-2026,25-Jul-1990,34 Pine Ave
+bureau_alpha,AL-103,Sameer Gupta,SAMEER GUPTA,595,460.0-815.0,0.3803,03-Jun-2026,09-Nov-1988,56 Oak Rd
+bureau_alpha,AL-104,Sofia Alvarez,SOFIA ALVAREZ,815,460.0-815.0,1.0,04-Jun-2026,20-Feb-1982,78 Maple Blvd
+bureau_alpha,AL-105,Owen Park,OWEN PARK,645,460.0-815.0,0.5211,05-Jun-2026,14-Sep-1987,90 Cedar Lane
+bureau_alpha,AL-106,Priya Singh,PRIYA SINGH,705,460.0-815.0,0.6901,06-Jun-2026,11-Aug-1993,21 Lotus Street
+bureau_alpha,AL-107,Veena Singh,VEENA SINGH,460,460.0-815.0,0.0,07-Jun-2026,12-Mar-1985,33 Birch Court
+bureau_alpha,AL-108,,,615,460.0-815.0,0.4366,08-Jun-2026,17-Apr-1991,88 Elm Street
+bureau_beta,B-201,Veena Singh,VEENA SINGH,83,60.0-91.0,0.7419,01-Jun-2026,12-Mar-1985,12 Rose Lane
+bureau_beta,B-202,Lina Verma,LINA VERMA,76,60.0-91.0,0.5161,02-Jun-2026,25-Jul-1990,34 Pine Ave
+bureau_beta,B-203,Sofia Alvarez,SOFIA ALVAREZ,91,60.0-91.0,1.0,04-Jun-2026,20-Feb-1982,78 Maple Blvd
+bureau_beta,B-204,Aisha Khan,AISHA KHAN,89,60.0-91.0,0.9355,05-Jun-2026,30-Jan-1992,77 Rose Street
+bureau_beta,B-205,Mateo Cruz,MATEO CRUZ,72,60.0-91.0,0.3871,06-Jun-2026,02-Dec-1984,44 Palm Avenue
+bureau_beta,B-206,Unknown Applicant,UNKNOWN APPLICANT,60,60.0-91.0,0.0,09-Jun-2026,,3 Unknown Way
+bureau_gamma,G-301,Veena Singh,VEENA SINGH,0.82,0.59-0.9,0.7419,01-Jun-2026,12-Mar-1985,12 Rose Lane
+bureau_gamma,G-302,Lina Verma,LINA VERMA,0.75,0.59-0.9,0.5161,02-Jun-2026,25-Jul-1990,34 Pine Ave
+bureau_gamma,G-303,Sameer Gupta,SAMEER GUPTA,0.59,0.59-0.9,0.0,03-Jun-2026,09-Nov-1988,56 Oak Rd
+bureau_gamma,G-304,Sofia Alvarez,SOFIA ALVAREZ,0.9,0.59-0.9,1.0,04-Jun-2026,20-Feb-1982,78 Maple Blvd
+bureau_gamma,G-305,Owen Park,OWEN PARK,0.64,0.59-0.9,0.1613,05-Jun-2026,14-Sep-1987,90 Cedar Lane
+bureau_gamma,G-306,Unknown Applicant,UNKNOWN APPLICANT,0.6,0.59-0.9,0.0323,09-Jun-2026,,3 Unknown Way
